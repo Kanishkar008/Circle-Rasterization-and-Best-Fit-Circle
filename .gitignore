@@ -1,0 +1,14 @@
+*.exe
+*.o
+*.obj
+*.dll
+*.a
+*.lib
+.vs/
+Debug/
+Release/
+x64/
+x86/
+.vscode/
+*.log
+*.tmp
